@@ -1,0 +1,19 @@
+#bg1{
+    background-image: url("https://www.lrostaffing.com/wp-content/uploads/2019/11/top-50-tech-interview-questions-850x550-2.jpg");
+    height: 600px;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
+.innerBox{
+    background-color: rgba(222, 227, 231, 0.251);
+}
+#bg2{
+    background-image: url("https://images.ctfassets.net/pdf29us7flmy/1WSxAX5ITvdjYQAZ0WQu0H/0086da62f87d8087118376269e5f463f/GettyImages-502197407_optimized.jpg?w=720&q=100&fm=jpg");
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
